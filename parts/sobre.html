@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Maciel Lima" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="shortcut icon" href="../img/icon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/apexcharts.min.js"></script>
+  <script src="../js/papaparse.min.js" defer></script>
+  <script src="../js/scripts.js" defer></script>
+  <title>Received Data - Lei de Benford</title>
+  <script async src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+  <div class="navbar">
+    <a href="../index.html">Início</a>
+    <a href="./modo.html">Docs</a>
+    <a href="./sobre.html">Sobre</a>
+  </div>
+
+  <div class="container">
+    <div class="titulo">
+      <h1>Análise das técnicas utilizadas</h1>
+    </div>
+    <div class="titulo">
+      <h2>Lei de Benford</h2>
+    </div>
+    <p>
+      A Lei de Benford, também conhecida como a Lei dos Primeiros Dígitos, é um fenômeno estatístico que descreve a
+      distribuição dos dígitos principais em muitos conjuntos de dados do mundo real. Ela afirma que, em muitos
+      conjuntos de dados, o primeiro dígito significativo (1 a 9) ocorre com mais frequência do que os dígitos
+      seguintes. Essa lei é frequentemente utilizada para detectar anomalias em dados financeiros, contábeis e
+      científicos.
+    </p>
+    <p>
+      A análise de dados numéricos desempenha um papel crucial em diversas áreas, desde a auditoria financeira até a
+      detecção de fraudes e a avaliação de fenômenos naturais. Nesse contexto, a Lei de Benford, também conhecida como a
+      Lei dos Primeiros Dígitos, tem ganhado destaque como uma ferramenta poderosa para a detecção de irregularidades em
+      conjuntos de dados.
+    </p>
+    <p>
+      A aplicação prática da Lei de Benford é baseada na ideia de que, em muitos conjuntos de dados naturais, como
+      populações de cidades, valores contábeis, preços de ações, entre outros, a distribuição dos primeiros dígitos
+      segue um padrão específico. Se um conjunto de dados não segue esse padrão, pode indicar erros ou fraudes nos
+      dados.
+    </p>
+    <p>
+      A distribuição esperada de frequência dos primeiros dígitos, de acordo com a Lei de Benford, é a seguinte:
+    </p>
+    <ul class="ulDist">
+      <li>Dígito 1:&nbsp;&nbsp;&nbsp;~30.1%</li>
+      <li>Dígito 2:&nbsp;&nbsp;&nbsp;~17.6%</li>
+      <li>Dígito 3:&nbsp;&nbsp;&nbsp;~12.5%</li>
+      <li>Dígito 4:&nbsp;&nbsp;&nbsp;~&nbsp;9.7%</li>
+      <li>Dígito 5:&nbsp;&nbsp;&nbsp;~&nbsp;7.9%</li>
+      <li>Dígito 6:&nbsp;&nbsp;&nbsp;~&nbsp;6.7%</li>
+      <li>Dígito 7:&nbsp;&nbsp;&nbsp;~&nbsp;5.8%</li>
+      <li>Dígito 8:&nbsp;&nbsp;&nbsp;~&nbsp;5.1%</li>
+      <li>Dígito 9:&nbsp;&nbsp;&nbsp;~&nbsp;4.6%</li>
+    </ul>
+    <p>
+      Aqui está um exemplo simples para ilustrar a Lei de Benford:
+    </p>
+    <p>
+      Exemplo: Dados Financeiros
+    </p>
+    <p>
+      Vamos considerar uma lista de valores representando despesas mensais de uma empresa em milhares de reais:
+    </p>
+    <p>
+      Lista = [102, 45, 367, 789, 234, 56, 876, 432, 90, 100, 832, 222, 150]
+    </p>
+    <p>
+      A aplicação da Lei de Benford envolve a análise dos primeiros dígitos desses valores. Vamos verificar quantas
+      vezes cada dígito ocorre como primeiro dígito significativo:
+    </p>
+    <ul class="ulDist">
+      <li>Dígito 1:&nbsp;&nbsp;&nbsp;3 vezes</li>
+      <li>Dígito 2:&nbsp;&nbsp;&nbsp;2 vezes</li>
+      <li>Dígito 3:&nbsp;&nbsp;&nbsp;1 vez</li>
+      <li>Dígito 4:&nbsp;&nbsp;&nbsp;1 vez</li>
+      <li>Dígito 5:&nbsp;&nbsp;&nbsp;1 vez</li>
+      <li>Dígito 6:&nbsp;&nbsp;&nbsp;0 vezes</li>
+      <li>Dígito 7:&nbsp;&nbsp;&nbsp;1 vez</li>
+      <li>Dígito 8:&nbsp;&nbsp;&nbsp;2 vezes</li>
+      <li>Dígito 9:&nbsp;&nbsp;&nbsp;1 vez</li>
+    </ul>
+    <p>
+      Neste exemplo, a Lei de Benford indicaria que o dígito 1 como primeiro dígito ocorre com mais frequência, seguido
+      por 2 e 8. Se a distribuição dos primeiros dígitos desviasse significativamente dessas expectativas, isso poderia
+      sugerir a necessidade de uma investigação mais aprofundada nos dados, pois desvios podem indicar erros ou
+      manipulações nos dados financeiros. Esta relação logarítmica intrigante foi primeiramente observada por Simon
+      Newcomb em 1881, um astrônomo e
+      matemático do século XIX.
+    </p>
+    <div class="titulo">
+      <h3>Teste do Qui-Quadrado</h3>
+    </div>
+    <p>
+      O teste qui-quadrado, muitas vezes representado como χ² (chi ao quadrado), é uma técnica estatística amplamente
+      utilizada para analisar a associação entre duas variáveis categóricas. Essas variáveis categóricas representam
+      categorias discretas, como sim/não, cores, grupos de idade, ou qualquer outro tipo de categoria que não seja
+      quantitativa.
+    </p>
+    <p>
+      O teste qui-quadrado é frequentemente aplicado para responder a perguntas como: "Existe uma relação significativa
+      entre a preferência de um produto (por exemplo, A ou B) e o sexo dos consumidores (masculino ou feminino)?" ou "Há
+      alguma associação entre a escolha de carros (sedan, SUV, caminhonete) e a faixa etária dos compradores (jovens,
+      adultos, idosos)?
+    </p>
+    <p>
+      Antes de conduzir o teste qui-quadrado, é necessário criar uma tabela de contingência, que é uma matriz que
+      organiza as frequências de ocorrência conjunta das duas variáveis. Isso permite comparar as frequências observadas
+      com as frequências esperadas sob a suposição de independência entre as variáveis (a chamada hipótese nula, H0).
+    </p>
+    <p>
+      O coração do teste qui-quadrado é a estatística qui-quadrado (χ²), que é calculada com base nas diferenças entre
+      as frequências observadas e esperadas. Quanto maior a discrepância entre essas frequências, maior será o valor da
+      estatística qui-quadrado.
+    </p>
+    <p>
+      Os graus de liberdade no teste qui-quadrado são determinados pelo número de categorias nas duas variáveis.
+      Geralmente, é calculado como (número de linhas - 1) x (número de colunas - 1). Com os graus de liberdade e o valor
+      da estatística qui-quadrado, você pode calcular o valor-p.
+    </p>
+    <p>
+      O valor-p é fundamental para a interpretação do teste. Se o valor-p for menor que um nível de significância
+      pré-definido (geralmente 0,05), isso sugere que as duas variáveis não são independentes e que há uma associação
+      estatisticamente significativa entre elas. Nesse caso, você rejeita a hipótese nula em favor da hipótese
+      alternativa, concluindo que existe uma relação entre as variáveis categóricas.
+    </p>
+    <p>
+      Em resumo, o teste qui-quadrado é uma ferramenta essencial para analisar a associação entre variáveis categóricas
+      e é amplamente utilizado em pesquisas e estudos que envolvem a análise de dados discretos. Ele fornece uma maneira
+      estatisticamente rigorosa de determinar se duas variáveis categóricas estão relacionadas e é valioso em diversas
+      áreas, desde ciências sociais até biologia e epidemiologia.
+    </p>
+    <div class="titulo">
+      <h3>Teste Estatístico Z</h3>
+    </div>
+    <p>
+      O teste Z é uma ferramenta estatística usada para avaliar a diferença entre um valor específico em um conjunto de
+      dados e a média do conjunto, expressa em termos do desvio padrão desse conjunto. Ele é útil para determinar se um
+      valor individual está significativamente diferente da média populacional.
+    </p>
+    <p>
+      Na fórmula do teste Z, o cálculo envolve subtrair a média do conjunto de dados do valor específico, e então
+      dividir essa diferença pelo desvio padrão do conjunto. A fórmula geral é expressa como:
+    </p>
+    <br>
+    <p>
+      \[ Z = \frac{{(X - \mu)}}{{\sigma}} \]
+    </p>
+    <br>
+    <p>
+      Onde:
+    </p>
+    <ul class="ulDist">
+      <li>Z é a pontuação Z,</li>
+      <li>X é o valor individual,</li>
+      <li>\({\mu}\) é a média populacional, e</li>
+      <li>\({\sigma}\) é o desvio padrão populacional.</li>
+    </ul>
+    <p>
+      O resultado Z indica quantos desvios padrão o valor
+      X está da média. Um valor de
+      Z maior sugere que o valor
+      X está mais longe da média do que seria esperado ao acaso, enquanto um valor menor indica o oposto.
+    </p>
+    <P>
+      O teste Z é frequentemente utilizado em contextos de inferência estatística para determinar se um valor observado
+      é estatisticamente significativo em relação à média populacional. Isso é especialmente comum em áreas como
+      pesquisa científica, economia e controle de qualidade, onde compreender a significância estatística de resultados
+      individuais é crucial.
+    </P>
+    <div class="titulo">
+      <h3>Coeficiente de Gini & Curva de Lorenz</h3>
+    </div>
+    <p>
+      O Coeficiente de Gini e a Curva de Lorenz são conceitos usados para medir a desigualdade em uma distribuição de
+      renda ou riqueza. É uma métrica numérica que quantifica a desigualdade em uma distribuição. Ele varia de 0 a
+      1, onde 0 representa igualdade total (cada pessoa tem a mesma renda) e 1 representa desigualdade total (uma pessoa
+      possui toda a renda).
+    </p>
+    <p>
+      A fórmula do Coeficiente de Gini é baseada na área entre a linha de igualdade perfeita (onde a renda é distribuída
+      de maneira uniforme) e a Curva de Lorenz (que representa a distribuição real):
+    </p>
+    <p>
+      O Coeficiente de Gini (\(G\)) é calculado pela fórmula:
+      \[ G = \frac{{A}}{{A + B}} \]
+    </p>
+    <p>
+      Onde:
+    </p>
+    <ul class="ulDist">
+      <li>G é o Coeficiente de Gini,</li>
+      <li>A é a área entre a Curva de Lorenz e a linha de igualdade,</li>
+      <li>B é a área abaixo da linha de igualdade.</li>
+    </ul>
+    <p>
+      A Curva de Lorenz ilustra a distribuição acumulada da renda em uma população. Quanto mais afastada da linha de
+      igualdade, maior a desigualdade. Quanto mais próximo o Coeficiente de Gini estiver de 0, mais igual é a
+      distribuição de renda.
+    </p>
+    <P>
+      Já a Curva de Lorenz é um gráfico que ilustra a distribuição acumulada da renda em uma população. A linha de
+      igualdade perfeita seria uma linha diagonal de 45 graus, representando uma distribuição totalmente igualitária. No
+      entanto, a Curva de Lorenz se afasta dessa linha conforme a desigualdade aumenta.
+    </P>
+    <P>
+      A área entre a Curva de Lorenz e a linha de igualdade é usada no cálculo do Coeficiente de Gini. Quanto maior a
+      distância entre a Curva de Lorenz e a linha de igualdade, maior será o Coeficiente de Gini, indicando maior
+      desigualdade.
+    </P>
+    <p>
+      Em resumo, o Coeficiente de Gini e a Curva de Lorenz são ferramentas essenciais para compreender e quantificar a
+      desigualdade em uma distribuição. Enquanto a Curva de Lorenz oferece uma representação visual, o Coeficiente de
+      Gini fornece uma medida numérica que simplifica a comparação entre diferentes distribuições de renda ou riqueza.
+      Esses conceitos são fundamentais para analisar e abordar questões relacionadas à equidade econômica.
+    </p>
+    <div class="download">
+      <h3>Trabalho de conclusão de curso</h3>
+      <p>Esta página web foi desenvolvida como estudo e trabalho de conclusão de curso apresentada ao Instituto Federal
+        do Ceará- IFCE Campus Tianguá-CE no curso de Ciência da Computação no ano de 2023. Portanto, para mais informações baixe o
+        artigo de conclusão de curso através do botão logo a baixo.</p>
+      <a href="../arq/Artigo_TCC_IFCE__Maciel_.pdf" download="Artigo_TCC_IFCE__Maciel_.pdf">
+        <button class="upload-label" id="bntTcc">Baixar TCC</button>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="social-icons">
+      <a href="https://wa.me/5588994474430" class="icon" target="_blank"><i style="font-size: 24px"
+          class="fa">&#xf232;</i></a>
+      <a href="https://www.facebook.com/maciel.lima.589" class="icon" target="_blank"><i style="font-size: 24px"
+          class="fa">&#xf082;</i></a>
+      <a href="https://www.instagram.com/maciel.ls/" class="icon" target="_blank"><i style="font-size: 24px" class="fa"
+          target="_blank">&#xf16d;</i></a>
+    </div>
+    <div class="subFooter">
+      Email: maciel.lima.souza02@aluno.ifce.edu.br<br />
+      Copyright &copy; 2023 By Maciel Lima
+    </div>
+  </footer>
+  <script>
+    MathJax.typesetPromise(["#formula"]);
+  </script>
+</body>
+
+</html>

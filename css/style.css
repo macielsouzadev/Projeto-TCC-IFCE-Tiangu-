@@ -1,0 +1,261 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7faf8;
+}
+
+.all {
+  min-width: 480px;
+}
+
+.navbar {
+  background-color: #333;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  font-size: 1rem;
+  padding: 15px 30px;
+  z-index: 2;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.upload-container {
+  margin-top: 6%;
+  text-align: center;
+}
+
+.upload-input {
+  display: none;
+}
+
+.upload-label {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.upload-label:hover {
+  background-color: #009600;
+  color: #fff;
+}
+
+.bnt {
+  width: 90px;
+  height: 35px;
+  color: #fff;
+  border-radius: 5px;
+  background-color: #333;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.bnt:hover {
+  background-color: #009600;
+  border: none;
+}
+
+#classific-b {
+  text-align: center;
+  font-size: 1.2rem;
+  border: solid 1px black;
+}
+
+.grafic {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.grafic-class {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 1.5%;
+}
+
+.grafic-class h2 {
+  text-align: center;
+}
+
+.grafic-class p {
+  line-height: 1.6rem;
+  text-align: justify;
+}
+
+.gn {
+  margin-top: 15px;
+}
+
+.gf {
+  z-index: 1;
+}
+
+.container {
+  padding: 5%;
+}
+
+.container_vd {
+  padding: 5%;
+  text-align: center;
+}
+
+.container_vd p {
+  margin: 3vw;
+  font-size: 1.2rem;
+}
+
+.titulo {
+  text-align: center;
+}
+
+.container p {
+  max-width: 860px;
+  margin: 0 auto;
+  text-indent: 1.6em;
+  text-align: justify;
+  line-height: 2rem;
+}
+
+.container h2 {
+  text-align: center;
+  margin: 3vw;
+}
+
+.download {
+  margin-top: 2%;
+  text-align: center;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 2%;
+}
+
+.social-icons {
+  font-size: 22px;
+}
+
+.icon {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.icon:hover {
+  color: #009600;
+}
+
+.subFooter {
+  margin-top: 1%;
+  font-size: 0.8rem;
+  line-height: 1.2rem;
+}
+
+.table {
+  width: 550px;
+  padding: 5px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.ulDist {
+  margin-left: 20%;
+  min-width: 450px;
+  max-width: 450px;
+}
+
+.ulDist li {
+  margin: 5px;
+}
+
+#bntTest {
+  font-size: 1.2rem;
+  border: none;
+
+}
+
+#bntTcc {
+  font-size: 1.2rem;
+  border: none;
+  margin-top: 2%;
+}
+
+#colBorda {
+  border: none;
+}
+
+.tableDados {
+  width: 520px;
+  height: 300px;
+  font-size: 1rem;
+  margin: 4vw 0px;
+  text-align: center;
+}
+
+.vd {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 2900px) {
+  .ulDist {
+    margin-left: 35%;
+  }
+}
+
+
+@media (max-width: 2000px) {
+  .ulDist {
+    margin-left: 25%;
+  }
+}
+
+@media (max-width: 1500px) {
+  .ulDist {
+    margin-left: 20%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .all {
+    margin-top: 10%;
+  }
+
+  .ulDist {
+    margin-left: 10%;
+  }
+}
+
+@media (max-width: 680px) {
+  .all {
+    margin-top: 18%;
+  }
+
+  .container {
+    margin-top: 5%;
+  }
+
+  .container_vd {
+    margin-top: 10%;
+  }
+
+  .ulDist {
+    margin-left: 2%;
+  }
+}

@@ -1,0 +1,114 @@
+@media (max-width: 1366px) {
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f7faf8;
+      }
+      
+      .navbar {
+        background-color: #333;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        font-size: 1rem;
+        padding: 15px 30px;
+        z-index: 2;
+      }
+      
+      .navbar a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+      }
+      
+      .navbar a:hover {
+        text-decoration: underline;
+      }
+      
+      .upload-container {
+        margin-top: 100px;
+        text-align: center;
+      }
+      
+      .upload-input {
+        display: none;
+      }
+      
+      .upload-label {
+        background-color: #333;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      
+      .upload-label:hover {
+        background-color: #009600;
+        color: #fff;
+      }
+      
+      .bnt {
+        width: 90px;
+        height: 35px;
+        color: #fff;
+        border-radius: 5px;
+        background-color: #333;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      
+      .bnt:hover {
+        background-color: #009600;
+        border: none;
+      }
+      
+      .grafic {
+        display: flex;
+        justify-content: center;
+        margin-top: 5%;
+      }
+      
+      .container{
+        padding: 7%;
+      }
+      
+      .titulo{
+        text-align: center;
+      }
+      
+      .container p{
+        text-indent: 1.5em;
+        text-align: justify;
+        line-height: 1.8rem;
+      }
+      
+      footer {
+        background-color: #333;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+      }
+      
+      .social-icons {
+        font-size: 24px;
+      }
+      
+      .icon {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+      
+      .icon:hover {
+        color:  #009600; 
+      }
+      
+      .subFooter{
+        margin-top: 1%;
+        font-size: 0.8rem;
+        line-height: 1.2rem;
+      }
+    
+}
